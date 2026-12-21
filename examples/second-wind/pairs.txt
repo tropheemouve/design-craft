@@ -1,0 +1,9 @@
+#0A0D12 #F3F5F7 text ink on paper
+#55616A #F3F5F7 text caption on paper
+#E72B2C #F3F5F7 large signal on paper
+#C81E20 #F3F5F7 text signal text on paper
+#FFFFFF #E72B2C large white on signal
+#0A0D12 #E72B2C text ink on signal
+#F3F5F7 #0A0D12 text paper on night
+#9AA6AF #0A0D12 text caption on night
+#E72B2C #0A0D12 large signal on night

@@ -1,0 +1,14 @@
+{
+  "name": "design-craft",
+  "description": "Graphic design craft for Claude: grids, type, colour, composition, review.",
+  "owner": {
+    "name": "tropheemouve"
+  },
+  "plugins": [
+    {
+      "name": "design-craft",
+      "source": "./",
+      "description": "Design procedures and measuring scripts: grids, typography, colour, composition, layout and usability review. Part of the craft trio with brand-craft and motion-craft."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+size 500 700
+option A
+bg #F3F5F7
+tri 28 20 44 13 #E72B2C up
+tri 28 33 44 34 #E72B2C down
+bar 20 74 60 9 #0A0D12
+lines 30 87 40 2 1.2 1.2 #0A0D12
+option B
+bg #F3F5F7
+tri -14 -6 116 24 #E72B2C up
+tri -14 18 116 66 #E72B2C down
+tri 44 18 30 50 #FFFFFF left
+bar 4 80 78 13 #0A0D12
+lines 4 95 24 2 0.8 0.8 #0A0D12
+option C
+bg #E72B2C
+bar 4 4 92 20 #F3F5F7
+tri 62 60 26 8 #F3F5F7 up
+tri 62 68 26 22 #F3F5F7 down
+lines 4 88 30 3 1 1 #0A0D12
