@@ -1,6 +1,6 @@
 ---
 name: build-composition
-description: "Compose a poster, cover, slide, hero screen, social post, illustration or pattern from masses, shapes and rhythm: reading order, one leading contrast, tone groups, balance, proportion, accents, safe zones. Sketches three different options as PNGs, looks at them and recommends one. Use when a layout is boring, empty, noisy or falls apart. Columns and margins: build-grid; colours: build-palette. Russian: «скомпонуй постер», «композиция скучная»."
+description: "Plan the composition of a slide, hero screen, social post, cover, illustration or pattern from masses, shapes and rhythm: reading order, one leading contrast, tone groups, balance, proportion, accents, safe zones. Sketches three different options as PNGs, looks at them and recommends one. Use when a layout is boring, empty, noisy or falls apart. A finished poster: make-poster; columns and margins: build-grid; colours: build-palette. Russian: «предложи варианты композиции», «композиция скучная»."
 ---
 
 # Build a composition
@@ -49,6 +49,7 @@ Save only when the file exists, a project skill started the job or the person as
 Reply in the user's language; keep terms of art in English in brackets where it helps.
 
 ## Next
+- The person wants the finished poster, not a sketch: `make-poster`.
 - Columns and margins for the chosen option: `build-grid`. Type sizes: `set-type`. Colours: `build-palette`.
 - Animating it: `motion-craft:shot-composition`. Checking the finished piece: `review-layout`.
 Skills of another plugin apply only if they are in your available skills; otherwise skip those lines.

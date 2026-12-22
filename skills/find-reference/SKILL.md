@@ -1,6 +1,6 @@
 ---
 name: find-reference
-description: "Turn a need for references, a style direction or something in the spirit of X into three clearly different directions from graphic design history, each with techniques to take, fit, limits and what not to copy, then recommend one. Use for moodboards, identity, poster, cover or site style, and explaining a movement. Palette, type and grid: build-palette, choose-typeface, build-grid. Russian: «подбери референсы», «в духе конструктивизма»."
+description: "Turn a need for references, a style direction or something in the spirit of X into three clearly different directions from graphic design history, each with techniques to take, fit, limits and what not to copy, then recommend one. Use for moodboards, identity, poster, cover or site style, and explaining a movement. A finished poster: make-poster; palette, type and grid: build-palette, choose-typeface, build-grid. Russian: «подбери референсы», «в духе конструктивизма»."
 ---
 
 # Find a reference

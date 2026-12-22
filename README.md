@@ -2,7 +2,7 @@
 
 ![A red kite with one white panel lies on white paper. Headline: How it looks.](assets/readme/hero.webp)
 
-A design studio's working habits for Claude: decide, calculate, look at the result, fix it. 13 skills and 7 small scripts for composition, grids, type, colour and review.
+A design studio's working habits for Claude: decide, calculate, look at the result, fix it. 14 skills and 9 small scripts for composition, grids, type, colour and review.
 
 ```bash
 claude plugin marketplace add tropheemouve/design-craft
@@ -47,6 +47,7 @@ Each task was run once with Claude Sonnet, with and without the plugin, and grad
 | Direction | `build-moodboard` | read a person's taste from the images they saved: measured colours, patterns, rules |
 | Direction | `find-reference` | get three distinct style directions from design history |
 | Story | `design-story` | map a journey, storyboard screens, structure a talk, edit copy |
+| Poster | `make-poster` | get a finished poster from one line: ten ideas, four drawings, a hard look, a redraw, two or three finalists |
 | Composition | `build-composition` | sketch and compare three compositions |
 | Grid | `build-grid` | calculate a print or screen grid and test a layout against it |
 | Type | `choose-typeface` | shortlist typefaces and check what a font file really supports |
@@ -68,6 +69,8 @@ Ask for one thing and you get that skill. Ask for a whole job and `design-projec
 | `typescale.py` | set-type | type scale, line heights, fluid `clamp()` values |
 | `fontcheck.py` | choose-typeface | glyph coverage, OpenType features and axes of a font file |
 | `sketch.py` | build-composition | draws composition options from a text spec so they can be compared |
+| `poster.py` | make-poster | renders drafts in an installed Chrome, puts them on one sheet, finds collisions, swapped fonts and weak contrast, lists fonts that hold your text |
+| `shapes.py` | make-poster | draws brush strokes, cut paper, cracks, falling grains and halftone as SVG |
 | `moodboard.py` | build-moodboard | recurring colours, tone and temperature of an image collection; numbered contact sheet |
 
 ## Three plugins, one project folder
@@ -78,9 +81,9 @@ design-craft works alone. Install [brand-craft](https://github.com/tropheemouve/
 
 ## What it does on your machine
 
-No hooks, no servers, no network calls, no data collection. The scripts read the image and font files you point them at and write PNG files or print numbers. Images that are not PNG are converted with `sips` or ImageMagick if you have one of them. Everything is plain text and readable Python that uses the standard library only.
+No hooks, no servers, no network calls, no data collection. The scripts read the image and font files you point them at and write PNG files or print numbers. Images that are not PNG are converted with `sips` or ImageMagick if you have one of them. `poster.py` opens your own HTML files in the Chrome, Chromium, Edge or Brave you already have. Everything is plain text and readable Python that uses the standard library only.
 
-It adds about 2,000 tokens to each session, and 1,500 to 1,900 more when a skill is used (measured with `claude plugin details`).
+It adds about 2,200 tokens to each session, and 1,500 to 2,300 more when a skill is used (measured with `claude plugin details`). `make-poster` works in rounds and reads its own reference files, so it takes longer than the rest: three to six minutes per poster in our runs.
 
 **If something goes wrong.** A skill does not start: name it, for example `/design-craft:design-project`. A script does not run: check that `python3 --version` prints 3.9 or later. Anything else: [open an issue](https://github.com/tropheemouve/design-craft/issues).
 
